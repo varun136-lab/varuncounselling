@@ -207,14 +207,14 @@ function mountBoxBreath() {
 
   bbDot = document.createElementNS(svgNS, 'circle');
   bbDot.setAttribute('r', '9');
-  bbDot.setAttribute('fill', '#CC2018');
+  bbDot.setAttribute('fill', '#F1362E');
 
   svg.appendChild(bgPath); svg.appendChild(bbFgPath); svg.appendChild(bbDot);
 
   const overlay = document.createElement('div');
   overlay.style.cssText = 'position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px';
   bbPhaseSpan = document.createElement('span');
-  bbPhaseSpan.style.cssText = "font-family:'Heading Now','Archivo',sans-serif;font-style:italic;font-weight:600;font-size:30px;color:#CC2018;line-height:1";
+  bbPhaseSpan.style.cssText = "font-family:'Heading Now','Archivo',sans-serif;font-style:italic;font-weight:600;font-size:30px;color:#F1362E;line-height:1";
   bbCountSpan = document.createElement('span');
   bbCountSpan.style.cssText = "font-family:'Archivo',sans-serif;font-weight:400;font-size:17px;color:#141310;opacity:0.75";
   overlay.appendChild(bbPhaseSpan); overlay.appendChild(bbCountSpan);
@@ -319,7 +319,7 @@ function renderScreener(kind, mount) {
   container.appendChild(kicker);
 
   const h2 = document.createElement('h2');
-  h2.style.cssText = "font-family:'Heading Now','Archivo',sans-serif;font-style:italic;font-weight:600;font-size:38px;line-height:1.06;color:#CC2018;margin:0 0 12px";
+  h2.style.cssText = "font-family:'Heading Now','Archivo',sans-serif;font-style:italic;font-weight:600;font-size:38px;line-height:1.06;color:#F1362E;margin:0 0 12px";
   h2.textContent = 'Where are you right now?';
   container.appendChild(h2);
 
@@ -350,8 +350,8 @@ function renderScreener(kind, mount) {
       btn.type = 'button';
       btn.setAttribute('data-opt', '1');
       btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-      btn.style.cssText = 'border:' + (on ? '1.5px solid #CC2018' : '1.5px solid rgba(20,19,16,0.2)') +
-        ';background:' + (on ? '#CC2018' : 'transparent') +
+      btn.style.cssText = 'border:' + (on ? '1.5px solid #F1362E' : '1.5px solid rgba(20,19,16,0.2)') +
+        ';background:' + (on ? '#F1362E' : 'transparent') +
         ';color:' + (on ? '#FCF3E3' : '#141310') +
         ';border-radius:999px;padding:9px 15px;font-size:13.5px;font-weight:' + (on ? '600' : '400') +
         ';cursor:pointer;line-height:1.2;font-family:\'Heading Now\',\'Archivo\',sans-serif';
@@ -369,7 +369,7 @@ function renderScreener(kind, mount) {
   const scoreBtn = document.createElement('button');
   scoreBtn.type = 'button';
   scoreBtn.disabled = !complete;
-  scoreBtn.style.cssText = 'background:' + (complete ? '#CC2018' : 'rgba(20,19,16,0.12)') +
+  scoreBtn.style.cssText = 'background:' + (complete ? '#F1362E' : 'rgba(20,19,16,0.12)') +
     ';color:' + (complete ? '#FCF3E3' : 'rgba(20,19,16,0.72)') +
     ';border:0;font-size:15.5px;font-weight:600;padding:15px 30px;border-radius:999px;cursor:' + (complete ? 'pointer' : 'default') +
     ';font-family:\'Heading Now\',\'Archivo\',sans-serif';
@@ -384,7 +384,7 @@ function renderScreener(kind, mount) {
 
   if (st.submitted && complete) {
     const result = document.createElement('div');
-    result.style.cssText = 'margin-top:26px;background:#FCF3E3;border:1.5px solid #CC2018;border-radius:20px;padding:26px 28px;display:flex;flex-direction:column;gap:12px';
+    result.style.cssText = 'margin-top:26px;background:#FCF3E3;border:1.5px solid #F1362E;border-radius:20px;padding:26px 28px;display:flex;flex-direction:column;gap:12px';
 
     const rk = document.createElement('span');
     rk.style.cssText = "font-family:'Heading Now','Archivo',sans-serif;font-style:italic;font-weight:600;font-size:13px;letter-spacing:0.06em;text-transform:uppercase;color:#2E3FCB";
@@ -393,7 +393,7 @@ function renderScreener(kind, mount) {
 
     const scoreLine = document.createElement('span');
     scoreLine.setAttribute('data-score', '1');
-    scoreLine.style.cssText = "font-family:'Heading Now','Archivo',sans-serif;font-style:italic;font-weight:600;font-size:34px;line-height:1.05;color:#CC2018";
+    scoreLine.style.cssText = "font-family:'Heading Now','Archivo',sans-serif;font-style:italic;font-weight:600;font-size:34px;line-height:1.05;color:#F1362E";
     scoreLine.textContent = total + ' of ' + cfg.max + ': ' + band.label;
     result.appendChild(scoreLine);
 
@@ -404,7 +404,7 @@ function renderScreener(kind, mount) {
 
     if (flagged) {
       const warn = document.createElement('span');
-      warn.style.cssText = 'font-size:14.5px;font-weight:500;line-height:1.55;color:#CC2018';
+      warn.style.cssText = 'font-size:14.5px;font-weight:500;line-height:1.55;color:#F1362E';
       warn.textContent = 'You answered yes to thoughts of being better off dead or hurting yourself. Please talk to someone today. Call or text 988 in Canada, any hour. If you are not safe right now, go to your nearest emergency department.';
       result.appendChild(warn);
     }
@@ -413,7 +413,7 @@ function renderScreener(kind, mount) {
     resultActions.style.cssText = 'display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:4px';
     const bookLink = document.createElement('a');
     bookLink.href = '/contact/';
-    bookLink.style.cssText = 'background:#CC2018;color:#FCF3E3;font-size:15px;font-weight:600;padding:14px 26px;border-radius:999px';
+    bookLink.style.cssText = 'background:#F1362E;color:#FCF3E3;font-size:15px;font-weight:600;padding:14px 26px;border-radius:999px';
     bookLink.className = 'cta';
     bookLink.textContent = 'Book a free 15 minutes';
     resultActions.appendChild(bookLink);
@@ -580,7 +580,7 @@ function renderCognitions() {
     const st = cogEl('span', 'font-size:13px;font-weight:400;color:rgba(20,19,16,0.7)');
     st.textContent = 'Showing ' + dom.label + '.';
     bar.appendChild(st);
-    const reset = cogEl('button', 'border:1.5px solid #CC2018;background:#CC2018;color:#FCF3E3;border-radius:999px;padding:7px 16px;font-size:13px;font-weight:500;cursor:pointer;line-height:1.2;' + FF,
+    const reset = cogEl('button', 'border:1.5px solid #F1362E;background:#F1362E;color:#FCF3E3;border-radius:999px;padding:7px 16px;font-size:13px;font-weight:500;cursor:pointer;line-height:1.2;' + FF,
       { type: 'button', 'data-cogchip': 'all' });
     reset.textContent = 'Show all twelve';
     reset.onclick = () => cogPick('all');
@@ -717,8 +717,8 @@ function renderCognitions() {
   const mkChip = (key, label, tint) => {
     const on = filter === key;
     const b = cogEl('button',
-      'flex:0 0 auto;border:1.5px solid ' + (on ? '#CC2018' : 'rgba(20,19,16,0.25)') +
-      ';background:' + (on ? '#CC2018' : 'transparent') + ';color:' + (on ? '#FCF3E3' : '#141310') +
+      'flex:0 0 auto;border:1.5px solid ' + (on ? '#F1362E' : 'rgba(20,19,16,0.25)') +
+      ';background:' + (on ? '#F1362E' : 'transparent') + ';color:' + (on ? '#FCF3E3' : '#141310') +
       ';border-radius:999px;padding:9px 15px;font-size:13.5px;font-weight:' + (on ? '600' : '400') +
       ';min-height:44px;cursor:pointer;line-height:1.2;' + FF +
       ';display:inline-flex;align-items:center;gap:7px;white-space:nowrap',
